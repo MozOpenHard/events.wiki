@@ -11,3 +11,18 @@
     * Realtime support
 * Development environment
     * Development style using CHIRIMEN (or other boards)
+
+* Desktop Interaction (Firefox or XULRunner based applications)
+    * Devices API
+        * USB API (OTG, HID, CDC and others)
+        * Serial API (UART debug)
+    * Applications Development
+        * XUL Based Applications
+        * Hybrid Applications
+
+* Mobile Interaction (FxOS)
+    * Devices API
+        * WebAPI/WebBluetooth (HID and Serial profile)
+        * WebAPI/WebUSB (OTG class)
+    * Applications Development
+        * Privileged app
