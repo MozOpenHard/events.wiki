@@ -1,3 +1,6 @@
+## Minites
+* https://etherpad.mozilla.org/wot-ww
+
 ## Agenda/Session list
 * Title (Desired time)
     * Subcontents
