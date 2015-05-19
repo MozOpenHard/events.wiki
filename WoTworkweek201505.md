@@ -21,6 +21,8 @@
     * Applications Development
         * XUL Based Applications
         * Hybrid Applications
+        * WebRTC Examples
+        * Using JS-Ctypes and HID API multi-platform library.
 
 * Mobile Interaction [(FxOS) day 23]
     * Devices API
