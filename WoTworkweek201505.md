@@ -12,7 +12,7 @@
 * Development environment
     * Development style using CHIRIMEN (or other boards)
 
-* Desktop Interaction (Firefox or XULRunner based applications)
+* Desktop Interaction [(Firefox or XULRunner based applications) day 23]
     * Devices API
         * USB API (OTG, HID, CDC and others)
         * Serial API (UART debug)
@@ -20,7 +20,7 @@
         * XUL Based Applications
         * Hybrid Applications
 
-* Mobile Interaction (FxOS)
+* Mobile Interaction [(FxOS) day 23]
     * Devices API
         * WebAPI/WebBluetooth (HID and Serial profile)
         * WebAPI/WebUSB (OTG class)
