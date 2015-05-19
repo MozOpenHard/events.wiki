@@ -12,6 +12,8 @@
 * Development environment
     * Development style using CHIRIMEN (or other boards)
 
+##### Machine to Machine (M2M) communications technology **
+
 * Desktop Interaction [(Firefox or XULRunner based applications) day 23]
     * Devices API
         * USB API (OTG, HID, CDC and others)
@@ -26,3 +28,5 @@
         * WebAPI/WebUSB (OTG class)
     * Applications Development
         * Privileged app
+
+** M2M is considered an integral part of the Internet of Things (IoT)
